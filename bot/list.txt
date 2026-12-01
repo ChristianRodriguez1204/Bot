@@ -1,9 +1,3 @@
-<!--
-  LIST.TXT: which topic files the bot reads, one per line, in order.
-  When you make a new topic file, add its name here too.
-  (about.txt, tests.txt and babble.txt load by themselves.)
--->
-
 shop.txt
 plants.txt
 quiz.txt
