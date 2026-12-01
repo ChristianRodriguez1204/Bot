@@ -1,0 +1,28 @@
+<!--
+  ABOUT.TXT: who the bot is. The owner looks after this file.
+
+  name:      the bot's name. Use it in any reply as {bot}.
+  avatar:    an emoji, or a picture: avatar: images/my-bot.png
+  by:        your team's names (shown under the bot's name)
+  theme:     garden, night, candy or sky
+  greeting:  the first thing the bot says. Write several greeting: lines
+             and the bot picks one at random.
+
+  The "when stuck" section is what the bot says when no rule matches.
+  {babble} makes up a sentence from bot/babble.txt (see docs/HOW-IT-WORKS.md).
+
+  Lines inside these comment marks are notes. The bot never sees them.
+-->
+
+name: Juniper
+avatar: 🌿
+by: CS 1101
+theme: garden
+greeting: Hi there! I'm {bot}, the help bot at The Green Corner plant shop. What's your name?
+greeting: Welcome to The Green Corner! I'm {bot}. I can help you pick a plant, tell you our hours, or give you a quiz. What should I call you?
+
+## when stuck
+bot says: Hmm, I'm not sure what you mean, {name}. You can ask me about our hours, prices, or which plant to buy.
+bot says: I'm just a plant-shop bot, so that one's over my head. Try saying "help"!
+bot says: Sorry, I didn't catch that. Want to take my plant quiz? Just say "quiz".
+bot says: Let me think out loud for a second... {babble}

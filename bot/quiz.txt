@@ -1,0 +1,44 @@
+<!--
+  QUIZ.TXT: one teammate's topic file. Put your name after by: below.
+
+  A three-question quiz. Each question's answers use "only after:" so the
+  bot knows which question you're answering. A they say: * rule catches
+  every wrong answer, because a follow-up with more matching words wins.
+-->
+
+by:
+
+## quiz-start
+they say: quiz | test me | play a game | game
+bot says: Plant quiz! Question 1: which plant stores water in its thick stem, a cactus or a fern?
+
+## q1-right
+only after: quiz-start
+they say: cactus | cactuses | cacti
+bot says: Correct! Question 2: true or false? Plants make oxygen.
+
+## q1-wrong
+only after: quiz-start
+they say: *
+bot says: Not quite: it's the cactus. Question 2: true or false? Plants make oxygen.
+
+## q2-right
+only after: q1-right, q1-wrong
+they say: true | yes | they do
+bot says: Right! Plants make oxygen from sunlight, water and air. Last question: what part of a plant drinks water, the leaves or the roots?
+
+## q2-wrong
+only after: q1-right, q1-wrong
+they say: *
+bot says: Actually, it's true: plants make oxygen from sunlight, water and air. Last question: what part of a plant drinks water, the leaves or the roots?
+
+## q3-right
+only after: q2-right, q2-wrong
+they say: roots | root | the roots
+bot says: Yes, the roots! That's the end of the quiz. You're a real plant expert, {name}.
+bot says: Yes, the roots! That's the end of the quiz. Nice work!
+
+## q3-wrong
+only after: q2-right, q2-wrong
+they say: *
+bot says: It's the roots! They soak up water from the soil. That's the end of the quiz. Say "quiz" to try again.

@@ -1,0 +1,52 @@
+<!--
+  TESTS.TXT: conversations the bot has to get right. Everyone shares this file.
+
+  Each test starts a brand-new chat:
+    ## what the test checks         starts a test
+    you: hello                      what a person types
+    expect: greetings               which rule should answer (or: when stuck)
+    remembers: name = Sam           (optional) what the bot should remember now
+
+  The Bot check runs every test on every pull request. If a new rule
+  breaks an old conversation, the check turns red and tells you where.
+-->
+
+## says hello and remembers your name
+you: hello!
+expect: greetings
+you: My name is Sam
+expect: name
+remembers: name = Sam
+you: thanks
+expect: thanks
+
+## helps pick a plant
+you: Which plant should I buy?
+expect: pick-a-plant
+you: I'm not sure
+expect: sunny-unsure
+you: hmm, maybe?
+expect: sunny-unsure
+you: yes, lots of sun
+expect: sunny-yes
+
+## the quiz, with one wrong answer
+you: quiz me!
+expect: quiz-start
+you: a fern
+expect: q1-wrong
+you: true
+expect: q2-right
+you: the roots
+expect: q3-right
+
+## remembers your plant for watering tips
+you: I have a fern
+expect: my-plant
+remembers: plant = fern
+you: how often should I water it?
+expect: watering
+
+## doesn't pretend to know everything
+you: what is the capital of France?
+expect: when stuck

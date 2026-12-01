@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="engine/style.css">
+</head>
+<body class="theme-garden">
+<div id="app">
+  <header id="top">
+    <div id="avatar" aria-hidden="true">…</div>
+    <div>
+      <h1 id="title">Waking up the bot…</h1>
+      <p id="byline"></p>
+    </div>
+  </header>
+  <div id="notice" hidden></div>
+  <div id="log" aria-live="polite"></div>
+  <p id="memory" hidden></p>
+  <form id="composer" autocomplete="off">
+    <label for="say" class="visually-hidden">Your message</label>
+    <input id="say" type="text" placeholder="Type a message…" maxlength="300" disabled>
+    <button id="send" type="submit" disabled>Send</button>
+  </form>
+</div>
+<nav id="bar" aria-label="Bot controls">
+  <button id="btn-restart" type="button">Restart chat</button>
+  <button id="btn-draft" type="button">Test a draft</button>
+  <button id="btn-tests" type="button">Tests</button>
+  <button id="btn-problems" type="button">Checking…</button>
+</nav>
+<p id="help"><kbd>Enter</kbd> sends &middot; click <strong>Why?</strong> under a reply to see which rule answered</p>
+<div id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="panel-title">
+  <div id="panel-box">
+    <div id="panel-head"><h2 id="panel-title"></h2><button id="panel-close" type="button" aria-label="Close">×</button></div>
+    <div id="panel-body"></div>
+  </div>
+</div>
+
+<!-- The engine. The bot itself lives in the bot/ folder. -->
+<script src="engine/bot.js"></script>
+<script src="engine/draft.js"></script>
+<script src="engine/chat.js"></script>
+</body>
+</html>

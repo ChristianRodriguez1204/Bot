@@ -1,0 +1,50 @@
+<!--
+  PLANTS.TXT: one teammate's topic file. Put your name after by: below.
+
+  This file shows two tricks:
+  - A follow-up question. pick-a-plant asks "Do you have a sunny window?"
+    and the rules with "only after: pick-a-plant" handle the answer.
+  - Specific beats general. "I'm not sure" contains "sure" (a yes!), but
+    "not sure" in sunny-unsure has more matching words, so it wins.
+  - Memory. "I have a {plant}" makes the bot remember the plant, and the
+    watering rule uses {plant} once it knows it.
+-->
+
+by:
+
+## pick-a-plant
+they say: what plant | which plant | what should i buy | recommend | new plant | buy a plant | want a plant | need a plant | get a plant | looking for a plant
+bot says: Happy to help you pick! First question: do you have a sunny window?
+
+## sunny-yes
+only after: pick-a-plant, sunny-unsure
+they say: yes | yeah | yep | sure | i do | it does | lots of sun
+bot says: Then you want a cactus or an aloe! They love sun and only need water every couple of weeks.
+
+## sunny-no
+only after: pick-a-plant, sunny-unsure
+they say: no | nope | not really | dark | no sun | shady
+bot says: No problem! A snake plant or a pothos is happy in the shade, and they're very hard to kill.
+
+## sunny-unsure
+only after: pick-a-plant, sunny-unsure
+they say: not sure | dont know | maybe | *
+bot says: I just need a yes or a no: does your window get sun for most of the day?
+
+## my-plant
+they say: i have a {plant} | i own a {plant} | my plant is a {plant} | i got a {plant}
+bot says: A {plant}! Lovely. Ask me about watering if you want tips for it.
+
+## watering
+they say: water | watering | how often | thirsty
+bot says: Water your {plant} when the top of the soil feels dry. Poke it with a finger to check!
+bot says: Most plants want water when the top inch of soil is dry. Too much water is worse than too little.
+
+## dying
+they say: dying | yellow | brown | drooping | sad plant | wilting
+bot says: Yellow leaves usually mean too much water. Brown, crispy edges usually mean too little. Which one sounds like your {plant}?
+bot says: Yellow leaves usually mean too much water. Brown, crispy edges usually mean too little. Which one sounds like yours?
+
+## favorite
+they say: favorite plant | best plant | your favorite
+bot says: A juniper, obviously. It's in my name!

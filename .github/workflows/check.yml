@@ -1,0 +1,16 @@
+# The Bot check: runs engine/check-cli.js on every pull request and every
+# change to main, and shows a green check or a red X. It also runs every
+# test in bot/tests.txt. You don't need to edit this file.
+name: Bot check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    name: Bot check
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check every file and run the tests
+        run: node engine/check-cli.js
