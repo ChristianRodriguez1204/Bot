@@ -1,65 +1,30 @@
-<!--
-  SHOP.TXT: one teammate's topic file. Put your name after by: below.
-
-  Cheat sheet:
-    ## rule-name                  starts a rule (lowercase, numbers, dashes)
-    they say: hi | hello          words that trigger it. | means "or".
-    they say: my name is {name}   {name} catches a word and the bot
-                                  remembers it for the rest of the chat
-    they say: *                   * means "any words at all"
-    bot says: Hello, {name}!      a reply. Several bot says: lines means
-                                  the bot picks one at random.
-    only after: other-rule        only works right after other-rule
-    only if: name                 only works once the bot remembers {name}
-
-  Lines inside these comment marks are notes. The bot never sees them.
--->
-
-by:
+by: Christian Rodriguez
 
 ## greetings
-they say: hi | hello | hey | hiya | good morning | good afternoon
-bot says: Hello! What's your name?
-bot says: Hi there! I'm {bot}. What should I call you?
-bot says: Hey, welcome back, {name}! What can I help you with?
+they say: hello | hi | hey
+bot says: Hey! Ready to study?
 
 ## name
-they say: my name is {name} | im {name} | call me {name} | i am {name}
-bot says: Nice to meet you, {name}! Ask me about plants, our hours, or say "quiz" for a plant quiz.
-bot says: Great name, {name}. What brings you to The Green Corner?
+they say: my name is {name}
+bot says: Nice to meet you, {name}!
 
-## how-are-you
-they say: how are you | hows it going | how are you doing
-bot says: I'm doing great, thanks! I've been watered and everything. How can I help?
+## topic
+they say: my favorite topic is {topic}
+bot says: I'll remember that you like {topic}.
 
-## hours
-they say: hours | open | close | closing | what time
-bot says: We're open 9 to 6, Tuesday through Sunday. We're closed on Mondays so the plants can rest.
-
-## where
-they say: where | address | location | find you
-bot says: The Green Corner is at 12 Fern Street, next to the bakery. Follow the smell of bread and ferns!
-
-## prices
-they say: price | prices | cost | how much | expensive | cheap
-bot says: Small plants start at $6, and big ones are up to $40. Cacti are the cheapest, because they don't need much.
+## recall
+they say: what do you remember
+bot says: Your name is {name} and your favorite topic is {topic}.
+bot says: Tell me your name and favorite topic first.
 
 ## help
-they say: help | what can you do | what do you know
-bot says: I can tell you our hours, where we are, and what things cost. I can help you pick a plant, give watering tips, or quiz you. Just ask!
-
-## joke
-they say: joke | funny | make me laugh
-bot says: What did the big flower say to the little flower? Hi, bud!
-bot says: Why do plants hate math? It gives them square roots.
-bot says: I'd tell you a joke about soil, but it's a little dirty.
+they say: help | what can you do
+bot says: Ask about SCBA, PPE, fire triangle, ladders, or type quiz.
 
 ## thanks
-they say: thanks | thank you | thx | cool | awesome
-bot says: You're welcome, {name}! Anything else?
-bot says: Happy to help!
+they say: thanks | thank you
+bot says: You're welcome!
 
-## bye
-they say: bye | goodbye | see you | see ya | gotta go
-bot says: Bye, {name}! Come visit the plants soon.
-bot says: Goodbye! Don't forget to water something today.
+## goodbye
+they say: goodbye | bye
+bot says: Good luck studying!
